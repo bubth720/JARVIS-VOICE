@@ -6,7 +6,7 @@ Branche `feat/voice-studio-005j`, base immuable `f917ef15ce74a045564ddabdc407ccd
 
 ## Télécharger depuis Android
 
-[Téléchargement direct du ZIP signé 005J](https://raw.githubusercontent.com/bubth720/JARVIS-VOICE/493b485ba3b094d3902bb99d361284a47b93b142/deliveries/mission005j/005j-experimental-apk.zip) · [taille, SHA256 et certificat](../../deliveries/mission005j/delivery.json) · [protocole Xiaomi sans PC](TEST-XIAOMI.md).
+[Téléchargement direct du ZIP signé 005J](https://raw.githubusercontent.com/bubth720/JARVIS-VOICE/493b485ba3b094d3902bb99d361284a47b93b142/deliveries/mission005j/005j-experimental-apk.zip) · [taille, SHA256 et certificat](https://github.com/bubth720/JARVIS-VOICE/blob/92d07453260553466c92196454b56929b7494b2f/deliveries/mission005j/delivery.json) · [protocole Xiaomi sans PC](TEST-XIAOMI.md).
 
 Garder 005I installée et votre sauvegarde. Importer le ZIP FP32 **déjà présent sur votre téléphone**, puis le `.jvi` chiffré local de 005I. Confirmer le bon profil B en comparant localement UUID/SHA/pack. Aucun réencodage, aucune migration forcée, aucun transfert de B au Cloud. Le propriétaire doit encore vérifier l’audibilité réelle, les pauses et la sélection sur Xiaomi.
 
