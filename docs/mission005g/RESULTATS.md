@@ -147,7 +147,7 @@ Les [preuves structurées](VALIDATION-CI.json) distinguent ces résultats des
 (artefact jusqu'au 14 novembre 2026). Installer uniquement
 `voiceQuality/build/delivery/JARVIS-VOICE-005G-experimental.apk` extrait de ce ZIP.
 Une copie durable de cette même APK est conservée dans
-[`deliveries/mission005g/005g-experimental-apk.zip`](../../deliveries/mission005g/005g-experimental-apk.zip).
+[`deliveries/mission005g/005g-experimental-apk.zip`](https://github.com/bubth720/JARVIS-VOICE/blob/92d07453260553466c92196454b56929b7494b2f/deliveries/mission005g/005g-experimental-apk.zip).
 Il ne s'agit pas d'un pack modèle : réutiliser le ZIP FP32 privé existant.
 
 APK : **29277161 octets**, SHA256
